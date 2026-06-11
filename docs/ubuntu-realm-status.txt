@@ -1,0 +1,22 @@
+Error 10: Missing option: -l/--label must be used with: -j, -o, -p, -P
+Check -h for correct useage.
+JURISENS.LEX
+  type: kerberos
+  realm-name: JURISENS.LEX
+  domain-name: jurisens.lex
+  configured: kerberos-member
+  server-software: active-directory
+  client-software: sssd
+  required-package: sssd-tools
+  required-package: sssd
+  required-package: libnss-sss
+  required-package: libpam-sss
+  required-package: adcli
+  required-package: samba-common-bin
+  login-formats: %U@jurisens.lex
+  login-policy: allow-realm-logins
+Lecture des listes de paquets…
+Construction de l'arbre des dépendances…
+Lecture des informations d'état…
+Calcul de la mise à jour…
+0 mis à jour, 0 nouvellement installés, 0 à enlever et 0 non mis à jour.

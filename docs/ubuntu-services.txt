@@ -1,0 +1,40 @@
+● ssh.service - OpenBSD Secure Shell server
+     Loaded: loaded (/usr/lib/systemd/system/ssh.service; disabled; preset: enabled)
+     Active: active (running) since Tue 2025-11-18 13:33:24 UTC; 43min ago
+TriggeredBy: ● ssh.socket
+       Docs: man:sshd(8)
+             man:sshd_config(5)
+   Main PID: 24979 (sshd)
+      Tasks: 1 (limit: 2267)
+     Memory: 1.2M (peak: 1.5M)
+        CPU: 25ms
+     CGroup: /system.slice/ssh.service
+             └─24979 "sshd: /usr/sbin/sshd -D [listener] 0 of 10-100 startups"
+
+nov. 18 13:33:24 srv-lyo-nxcd-01 systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+nov. 18 13:33:24 srv-lyo-nxcd-01 sshd[24979]: Server listening on 0.0.0.0 port 22.
+nov. 18 13:33:24 srv-lyo-nxcd-01 sshd[24979]: Server listening on :: port 22.
+nov. 18 13:33:24 srv-lyo-nxcd-01 systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+nov. 18 13:30:19 srv-lyo-nxcd-01 systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+nov. 18 13:30:19 srv-lyo-nxcd-01 sshd[8072]: Server listening on 0.0.0.0 port 22.
+nov. 18 13:30:19 srv-lyo-nxcd-01 sshd[8072]: Server listening on :: port 22.
+nov. 18 13:30:19 srv-lyo-nxcd-01 systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+nov. 18 13:30:36 srv-lyo-nxcd-01 sshd[8074]: Accepted password for jurisens from 192.168.10.10 port 65511 ssh2
+nov. 18 13:30:36 srv-lyo-nxcd-01 sshd[8074]: pam_unix(sshd:session): session opened for user jurisens(uid=1000) by jurisens(uid=0)
+nov. 18 13:33:24 srv-lyo-nxcd-01 systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+nov. 18 13:33:24 srv-lyo-nxcd-01 sshd[8072]: Received signal 15; terminating.
+nov. 18 13:33:24 srv-lyo-nxcd-01 systemd[1]: ssh.service: Deactivated successfully.
+nov. 18 13:33:24 srv-lyo-nxcd-01 systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+nov. 18 13:33:24 srv-lyo-nxcd-01 systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+nov. 18 13:33:24 srv-lyo-nxcd-01 sshd[24979]: Server listening on 0.0.0.0 port 22.
+nov. 18 13:33:24 srv-lyo-nxcd-01 sshd[24979]: Server listening on :: port 22.
+nov. 18 13:33:24 srv-lyo-nxcd-01 systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Service                    Startup  Current   Notes
+nextcloud.apache           enabled  active    -
+nextcloud.logrotate        enabled  inactive  timer-activated
+nextcloud.mysql            enabled  active    -
+nextcloud.nextcloud-cron   enabled  active    -
+nextcloud.nextcloud-fixer  enabled  inactive  -
+nextcloud.php-fpm          enabled  active    -
+nextcloud.redis-server     enabled  active    -
+nextcloud.renew-certs      enabled  active    -
